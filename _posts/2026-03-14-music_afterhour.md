@@ -1,6 +1,6 @@
 ---
 title: "労働後に聴くmy favorite songs"
-date: 2026-02-28
+date: 2026-03-14
 categories: diary
 ---
 ### "I can't handle it."って言いたい
@@ -13,13 +13,6 @@ categories: diary
 
 自分で選んだ仕事だけど、辛すぎて楽しいと思えたことがない。苦しみの対価で給料をもらっている。<br>だから、救いを求めて音楽を聴く。<br><br>
 
-### dodoの『era it』みたいな散々な毎日の心の拠り所を見つけたい
-直球だけど、dodoちゃんの曲は沁みる。<br>大学生のころ、溝の口の近くに住んでいて、毎日が聖地巡礼だった。溝の口の車校に通って、dodoちゃんの後輩を自称していた。<br>
-
-大人になったら、いくら頑張っても、誰も褒めてくれない。
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/-mlgq7TQ-So?si=qt8pY9AgZ2t9aUzD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<br><br>
 
 
 ### SHISHAMOの『明日も』みたいな耐える理由がほしい
@@ -41,4 +34,5 @@ categories: diary
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/gG3NrUV8Tx8?si=ptyT9ynnfn5uFvCl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <br><br>
-同じアルバムの「サービスエリアでソフトクリーム」という曲も好きだ。<br>前職で先輩と遠出したとき、迷子になって帰社が遅れてるのに、サービスエリアでソフトクリームを食べた思い出がよみがえる。直球だね。<br>慣習的な社風の中で金髪や銀髪にしたり、気に食わないことをはっきり言ったり、人からどう見られているかなんて知ったこっちゃないって先輩だった。元気にしてるかな。
+
+同じアルバムの「サービスエリアでソフトクリーム」という曲も好きだ。<br>前職で先輩と遠出したとき、迷子になって帰社が遅れてるのに、サービスエリアでソフトクリームを食べた思い出がよみがえる。直球だね。<br>別に急がなくてもいいのに、忙しなく生きてる。<br>慣習的な社風の中で金髪や銀髪にしたり、気に食わないことをはっきり言って、人からどう見られているかなんて知ったこっちゃないって先輩だった。元気にしてるかな。
