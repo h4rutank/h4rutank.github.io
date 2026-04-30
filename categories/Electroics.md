@@ -1,12 +1,10 @@
 ---
-layout: page
+layout: default
 title: "Electronics"
 permalink: /categories/Electronics/
 ---
 
-# Electronics
-
-Electronics posts
+電子工作
 
 <ul>
   {% for post in site.categories.Electronics %}
