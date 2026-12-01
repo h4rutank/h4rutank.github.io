@@ -48,6 +48,9 @@ jobs:
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+      - name: Copy sitemap under a second name
+        # Search Console の "Couldn't fetch" の切り分け用。同じ内容を別の URL でも公開する
+        run: cp _site/sitemap.xml _site/sitemap-2.xml
       - name: Upload artifact
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v3
