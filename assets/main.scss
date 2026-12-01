@@ -75,3 +75,55 @@
   border-radius: 3px;
   padding: 0.15em 0.4em 0.25em;
 }
+
+// Sticky heading (assets/sticky-headings.js): the chapter title that scrolled
+// off the top stays visible.
+.sticky-headings {
+  --row: 40px;
+  --pad: 10px;
+  padding: var(--pad) 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid $grey-color-light;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+
+  &[hidden] {
+    display: none;
+  }
+
+  button {
+    display: block;
+    width: 100%;
+    height: var(--row);
+    padding: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    text-align: left;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: var(--row);
+    font-weight: bold;
+    color: $text-color;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+      background: #f3f3f8;
+    }
+  }
+}
+
+// Keep a heading reached through an anchor link clear of the bar.
+.post-content {
+  h2,
+  h3,
+  h4 {
+    scroll-margin-top: 72px;
+  }
+}
