@@ -1,5 +1,5 @@
 ---
-title: 自作キーボードを作りましたとさ
+title: 自作キーボードを作りました
 date: 2026-03-15
 categories: Electronics
 ---
@@ -36,7 +36,7 @@ categories: Electronics
 | LDO | LM3940IMPX-3.3/NOPB | USB電源からMCU電源を生成する低損失のLDO。出力電流は1Aもいらないと思うけど、ヒートシンク無しだから余裕をもって |
 | ESD | ESD122DMXR | USBのデータラインのESD対策 |
 | Schottky Diode | SS34 | USB電源（VBUS）への逆流防止用 |
-| Diode | 1N1418W | キーマトリクス用の整流ダイオード |
+| Diode | 1N4148W | キーマトリクス用の整流ダイオード |
 
 <br>
 
@@ -136,7 +136,7 @@ MCUのピン配置やキーマトリクスなどのハードウェア情報`keyb
 
 * 開発環境: Windows 11
 * IDE: STM32cubeIDE v1.18.1
-    * 最新バージョンではGUIのコンフィグツールSW4STM32がIDEと別々になって、使いにくいので昔のバージョン
+    * 最新バージョンではGUIのコンフィグツールSTM32CubeMXがIDEと別々になって、使いにくいので昔のバージョン
 * Debugger Probe: ST-LINK v2
 <br>
 
