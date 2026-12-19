@@ -127,3 +127,57 @@
     scroll-margin-top: 72px;
   }
 }
+
+// 記事内の画像をクリックすると拡大表示する（assets/lightbox.js）。
+// 閉じるボタンは、スクロールしても画面の右上に固定する。
+.post-content img.zoomable {
+  cursor: zoom-in;
+}
+
+html.lightbox-open {
+  overflow: hidden;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.85);
+
+  &[hidden] {
+    display: none;
+  }
+
+  .lightbox-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    background: #fff;
+    cursor: default;
+  }
+
+  .lightbox-close {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    font-size: 28px;
+    line-height: 1;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      background: #000;
+    }
+  }
+}
