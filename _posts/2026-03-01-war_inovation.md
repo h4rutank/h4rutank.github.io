@@ -10,7 +10,7 @@ categories: Random
 <img src="/img/0228_01.jpeg" width="50%" height="auto">
 <br>
 
-ホテルニューオータニの最上階レストラン「VIEW & DINING THE SKY」は、床が回転（0.0143 rpm=70分で一周）する回転展望レストランだった。<br>
+ホテルニューオータニの最上階レストラン「VIEW & DINING THE SKY」は、床が回転（0.0143rpm=70分で一周）する回転展望レストランだった。<br>
 
 建設に携わった大成建設によると、レストランの回転機構には戦艦大和の砲台を回転させるベアリング技術が応用されているらしい。（参考: [大成建設](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.taisei.co.jp/MungoBlobs/810/103/jigyohokoku2009_01.pdf)）<br>
 

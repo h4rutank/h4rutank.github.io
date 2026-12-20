@@ -164,7 +164,7 @@ CCやMCUとの接続は問題がなさそうなので、クロックに問題が
 回路の問題の99%は設計者による技術資料の確認不足が原因（ソース不明）なので、STM32F072のデータシートとリファレンス・マニュアルのUSBに関する内容を読み直す。<br><br>
 
 データシートの3.21 Universal serial bus (USB)を読むと、
-> The STM32F072x8/xB embeds a full-speed USB device peripheral compliant with the USB specification version 2.0. The internal USB PHY supports USB FS signaling, embedded DP pull-up and also battery charging detection according to Battery Charging Specification Revision 1.2. The USB interface implements a full-speed (12 Mbit/s) function interface with added support for USB 2.0 Link Power Management.
+> The STM32F072x8/xB embeds a full-speed USB device peripheral compliant with the USB specification version 2.0. The internal USB PHY supports USB FS signaling, embedded DP pull-up and also battery charging detection according to Battery Charging Specification Revision 1.2. The USB interface implements a full-speed (12Mbit/s) function interface with added support for USB 2.0 Link Power Management.
 
 と書いてある。<br>データラインのプルアップ抵抗は内蔵されていて、転送速度はFSに設定されてるんかい！<br>
 
